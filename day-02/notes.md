@@ -1,0 +1,2 @@
+- Git lives on our computer.
+- GitHub lives on the internet.
